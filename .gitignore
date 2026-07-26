@@ -1,0 +1,18 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.pyc
+*.pyo
+
+# Database & Runtime files
+jobs.db
+*.log
+
+# Environment & Sensitive local settings containing passwords/credentials
+.env
+settings.json
+
+# IDE / OS specific files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
